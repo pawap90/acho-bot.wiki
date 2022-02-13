@@ -106,11 +106,19 @@ NOTION_VERSION=2021-08-16     # The Notion API version we are using
 ```
 
 ## 3. Run the bot!
-After everything is set up, you can run the bot using the following command:
+After everything is set up, you can run the bot using the following commands:
 
+```
+npm run build
+
+npm start
+```
+
+Or you can run it in development mode:
 ```
 npm run dev
 ```
+
 In the logs, you will see AchoBot trying to connect but failing. This is because we haven't logged in yet! 
 
 ## 4. Log in to AchoBot with your bot's Twitch account
