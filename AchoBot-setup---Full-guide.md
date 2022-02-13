@@ -2,7 +2,7 @@
 AchoBot requires the following dependencies to run:
 - [Node.js](https://nodejs.org/en/)
 - [npm](https://www.npmjs.com/)
-- Notion API Key
+- [Notion API Key](#notion-api-key)
 - Notion Database
 - Twitch Account
 - Twitch Application
